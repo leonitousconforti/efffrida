@@ -18,11 +18,11 @@
     },
     "dependencies": {
         "@efffrida/platform": "latest",
-        "effect": "4.1.4"
+        "effect": "4.2.0"
     },
     "devDependencies": {
         "@effect/tsgo": "0.73.2",
-        "@effect/vitest": "4.1.4",
+        "@effect/vitest": "4.2.0",
         "@efffrida/polyfills": "latest",
         "@efffrida/vitest-pool": "latest",
         "@types/frida-gum": "19.13.0",
@@ -38,7 +38,7 @@
         "vitest": "5.1.0"
     },
     "peerDependencies": {
-        "effect": "4.1.4"
+        "effect": "4.2.0"
     },
     "packageManager": "pnpm@12.26.0+sha512.5b4e5e08e703dcbc8bfe091e747d1cf70b3449d96da39137b050cb4904f3eaa4ce3cf9e45fb09a3290a64f03d8e8b370f95b90ef9a937fd00fb39f83348345a9"
 }
