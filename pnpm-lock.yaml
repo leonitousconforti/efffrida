@@ -356,8 +356,8 @@ importers:
         specifier: 4.1.4
         version: 4.1.4(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
       flatted:
-        specifier: 3.4.4
-        version: 3.4.4
+        specifier: 3.6.0
+        version: 3.6.0
       vite:
         specifier: 8.3.8
         version: 8.3.8(@types/node@26.6.11)
@@ -445,8 +445,8 @@ importers:
         specifier: 4.1.4
         version: 4.1.4(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
       flatted:
-        specifier: 3.4.4
-        version: 3.4.4
+        specifier: 3.6.0
+        version: 3.6.0
       vite:
         specifier: 8.3.8
         version: 8.3.8(@types/node@26.6.11)
@@ -485,8 +485,8 @@ importers:
         specifier: 4.1.4
         version: 4.1.4(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
       flatted:
-        specifier: 3.4.4
-        version: 3.4.4
+        specifier: 3.6.0
+        version: 3.6.0
       vite:
         specifier: 8.3.8
         version: 8.3.8(@types/node@26.6.11)
@@ -565,8 +565,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       flatted:
-        specifier: 3.4.4
-        version: 3.4.4
+        specifier: 3.6.0
+        version: 3.6.0
       oxfmt:
         specifier: 0.79.0
         version: 0.79.0
@@ -629,8 +629,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       flatted:
-        specifier: 3.4.4
-        version: 3.4.4
+        specifier: 3.6.0
+        version: 3.6.0
       frida:
         specifier: 17.26.2
         version: 17.26.2
@@ -2329,8 +2329,8 @@ packages:
   fix-dts-default-cjs-exports@1.0.1:
     resolution: {integrity: sha512-pVIECanWFC61Hzl2+oOCtoJ3F17kglZC/6N94eRWycFgBH35hHx0Li604ZIzhseh97mf2p0cv7vVrOZGoqhlEg==}
 
-  flatted@3.4.4:
-    resolution: {integrity: sha512-5+ybhBZANEJxaH3X5evAFatUxLfEHSr7n6kYJ+1Qd0mUqr4eu9gIf6GDbWHf8RJijHrjjO8G+la14SlL2SeS1Q==}
+  flatted@3.6.0:
+    resolution: {integrity: sha512-1Szo+c/GCm/cKBovrfT0Wpqw7fiqZg/xzlZtLtvWlYyvT4zUGZTS8Qo3sXPQ0nWqMg3N4nEFL2Ukzrjnsopwbg==}
 
   flru@1.0.2:
     resolution: {integrity: sha512-kWyh8ADvHBFz6ua5xYOPnUroZTT/bwWfrCeL0Wj1dzG4/YOmOcfJ99W8dOVyyynJN35rZ9aCOtHChqQovV7yog==}
@@ -4694,7 +4694,7 @@ snapshots:
       mlly: 1.8.2
       rollup: 4.68.0
 
-  flatted@3.4.4: {}
+  flatted@3.6.0: {}
 
   flru@1.0.2: {}
 
