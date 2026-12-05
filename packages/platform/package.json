@@ -61,7 +61,7 @@
         "@types/node": "26.6.11",
         "birpc": "4.2.0",
         "effect": "4.1.4",
-        "flatted": "3.4.4",
+        "flatted": "3.6.0",
         "vite": "8.3.8",
         "vitest": "5.1.0"
     },
