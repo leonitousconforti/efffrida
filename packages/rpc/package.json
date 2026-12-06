@@ -74,7 +74,7 @@
         "@effect/platform-node": "4.1.4",
         "@effect/vitest": "4.1.4",
         "@efffrida/platform": "workspace:*",
-        "@types/frida-gum": "19.13.0",
+        "@types/frida-gum": "19.14.0",
         "@types/node": "26.6.11",
         "effect": "4.1.4",
         "frida": "17.26.2",
