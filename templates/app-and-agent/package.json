@@ -16,15 +16,15 @@
         "test": "vitest"
     },
     "dependencies": {
-        "@effect/platform-node": "4.1.4",
+        "@effect/platform-node": "4.2.1",
         "@efffrida/frida-tools": "latest",
         "@efffrida/platform": "latest",
         "@efffrida/rpc": "latest",
-        "effect": "4.1.4"
+        "effect": "4.2.1"
     },
     "devDependencies": {
         "@effect/tsgo": "0.73.2",
-        "@effect/vitest": "4.1.4",
+        "@effect/vitest": "4.2.1",
         "@efffrida/polyfills": "latest",
         "@efffrida/vitest-pool": "latest",
         "@types/frida-gum": "19.14.0",
@@ -42,7 +42,7 @@
         "vitest": "5.1.0"
     },
     "peerDependencies": {
-        "effect": "4.1.4"
+        "effect": "4.2.1"
     },
     "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871"
 }
