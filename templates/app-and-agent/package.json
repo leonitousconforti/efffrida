@@ -34,7 +34,7 @@
         "flatted": "3.4.4",
         "frida": "17.32.0",
         "oxfmt": "0.83.0",
-        "oxlint": "1.98.0",
+        "oxlint": "1.97.0",
         "oxlint-tsgolint": "7.0.2009",
         "redis": "6.4.0",
         "typescript": "7.0.2",
