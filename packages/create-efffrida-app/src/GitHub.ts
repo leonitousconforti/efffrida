@@ -10,7 +10,6 @@ import * as Stream from "effect/Stream";
 
 import type { TemplateType } from "./Domain.ts";
 
-import * as NodeSink from "@effect/platform-node/NodeSink";
 import * as Tar from "tar";
 
 /**
@@ -48,27 +47,22 @@ export class GitHub extends Context.Service<GitHub>()("create-efffrida-app/GitHu
             template: TemplateType
         ) {
             const directory = yield* fs.makeTempDirectoryScoped({ prefix: "create-efffrida-app-" });
-            yield* codeloadClient.get(`/tar.gz/${ref}`).pipe(
-                HttpClientResponse.stream,
-                Stream.run(
-                    NodeSink.fromWritable({
-                        evaluate: () =>
-                            Tar.extract({
-                                cwd: directory,
-                                strip: 1,
-                                filter: (path) => isNeeded(path, template),
-                            }) as NodeJS.WritableStream,
-                        onError: (cause) => cause,
-                    })
-                ),
-                Effect.mapError(
-                    (cause) =>
-                        new CliError.UserError({
-                            cause,
-                            userMessage: `Failed to download template '${template}' from ref '${ref}' of the efffrida repository, use --ref to pick another branch, tag or commit`,
-                        })
-                )
-            );
+            const tarball = codeloadClient.get(`/tar.gz/${ref}`).pipe(HttpClientResponse.stream);
+            const context = yield* Effect.context<never>();
+            yield* Effect.tryPromise({
+                try: (signal) =>
+                    Tar.extract({
+                        input: Stream.toReadableStreamWith(tarball, context, { signal }),
+                        cwd: directory,
+                        strip: 1,
+                        filter: (path) => isNeeded(path, template),
+                    }),
+                catch: (cause) =>
+                    new CliError.UserError({
+                        cause,
+                        userMessage: `Failed to download template '${template}' from ref '${ref}' of the efffrida repository, use --ref to pick another branch, tag or commit`,
+                    }),
+            });
             return directory;
         });
 
