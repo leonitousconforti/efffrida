@@ -1,5 +1,11 @@
 # @efffrida/sql
 
+## 0.0.54
+
+### Patch Changes
+
+- 925f3b6: bump to effect 4.2.1
+
 ## 0.0.53
 
 ### Patch Changes

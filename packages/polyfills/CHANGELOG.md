@@ -1,5 +1,11 @@
 # @efffrida/polyfills
 
+## 0.0.26
+
+### Patch Changes
+
+- 925f3b6: bump to effect 4.2.1
+
 ## 0.0.25
 
 ### Patch Changes

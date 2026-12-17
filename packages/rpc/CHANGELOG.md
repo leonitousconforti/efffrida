@@ -1,5 +1,18 @@
 # @efffrida/rpc
 
+## 0.0.74
+
+### Patch Changes
+
+- 925f3b6: bump to effect 4.2.1
+- 32691ab: Frida 17.32.0 <https://frida.re/news/2026/12/15/frida-17-32-0-released/>
+- 01d9558: Frida 17.32.1 <https://frida.re/news/2026/12/16/frida-17-32-1-released/>
+- Updated dependencies [925f3b6]
+- Updated dependencies [32691ab]
+- Updated dependencies [01d9558]
+    - @efffrida/frida-tools@0.0.70
+    - @efffrida/polyfills@0.0.26
+
 ## 0.0.73
 
 ### Patch Changes
