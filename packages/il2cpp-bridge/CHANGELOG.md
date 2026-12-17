@@ -1,5 +1,11 @@
 # @efffrida/il2cpp-bridge
 
+## 0.0.63
+
+### Patch Changes
+
+- 925f3b6: bump to effect 4.2.1
+
 ## 0.0.62
 
 ### Patch Changes

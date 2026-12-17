@@ -1,5 +1,11 @@
 # @efffrida/gplayapi
 
+## 0.0.44
+
+### Patch Changes
+
+- 925f3b6: bump to effect 4.2.1
+
 ## 0.0.43
 
 ### Patch Changes
