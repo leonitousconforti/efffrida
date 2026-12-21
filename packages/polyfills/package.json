@@ -1,6 +1,6 @@
 {
     "name": "@efffrida/polyfills",
-    "version": "0.0.20",
+    "version": "0.0.26",
     "description": "Polyfills for running effect in Frida's GumJS runtime",
     "keywords": [
         "effect-ts",
@@ -53,6 +53,6 @@
         "text-encoding-utf-8": "1.0.2"
     },
     "devDependencies": {
-        "@types/frida-gum": "19.12.0"
+        "@types/frida-gum": "19.15.0"
     }
 }

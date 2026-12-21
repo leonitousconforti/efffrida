@@ -1,5 +1,57 @@
 # create-efffrida-app
 
+## 0.0.33
+
+### Patch Changes
+
+- b6d3177: Extract templates with effect's tar decoder instead of the tar package
+- 925f3b6: bump to effect 4.2.1
+- 32691ab: Frida 17.32.0 <https://frida.re/news/2026/12/15/frida-17-32-0-released/>
+- 01d9558: Frida 17.32.1 <https://frida.re/news/2026/12/16/frida-17-32-1-released/>
+
+## 0.0.32
+
+### Patch Changes
+
+- f530fc7: bump to effect 4.1.4
+
+## 0.0.31
+
+### Patch Changes
+
+- 952c567: bump to effect 4.1.3
+
+## 0.0.30
+
+### Patch Changes
+
+- 9b4b5ea: bump to effect 4.1.2
+- b91c0e6: Frida 17.26.2 <https://frida.re/news/2026/11/07/frida-17-26-2-released/>
+
+## 0.0.29
+
+### Patch Changes
+
+- 1b8a77e: Frida 17.26.0 <https://frida.re/news/2026/11/05/frida-17-26-0-released/>
+
+## 0.0.28
+
+### Patch Changes
+
+- edf94bf: Frida 17.25.2 <https://frida.re/news/2026/11/02/frida-17-25-2-released/>
+
+## 0.0.27
+
+### Patch Changes
+
+- c2be819: bump to frida 17.25.1
+
+## 0.0.26
+
+### Patch Changes
+
+- 5797c25: bump to effect 4.1.1
+
 ## 0.0.25
 
 ### Patch Changes

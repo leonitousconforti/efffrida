@@ -1,6 +1,6 @@
 {
     "name": "@efffrida/il2cpp-bridge",
-    "version": "0.0.57",
+    "version": "0.0.63",
     "description": "Effect wrappers around frida-il2cpp-bridge",
     "keywords": [
         "effect-ts",
@@ -56,10 +56,10 @@
         "frida-il2cpp-bridge": "0.14.0"
     },
     "devDependencies": {
-        "@types/frida-gum": "19.12.0",
-        "effect": "4.1.0"
+        "@types/frida-gum": "19.15.0",
+        "effect": "4.2.1"
     },
     "peerDependencies": {
-        "effect": "4.1.0"
+        "effect": "4.2.1"
     }
 }

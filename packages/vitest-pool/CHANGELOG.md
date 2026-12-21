@@ -1,5 +1,78 @@
 # @efffrida/vitest-pool
 
+## 0.0.61
+
+### Patch Changes
+
+- 925f3b6: bump to effect 4.2.1
+- Updated dependencies [925f3b6]
+- Updated dependencies [32691ab]
+- Updated dependencies [01d9558]
+    - @efffrida/frida-tools@0.0.70
+    - @efffrida/polyfills@0.0.26
+
+## 0.0.60
+
+### Patch Changes
+
+- f530fc7: bump to effect 4.1.4
+- Updated dependencies [f530fc7]
+    - @efffrida/frida-tools@0.0.69
+    - @efffrida/polyfills@0.0.25
+
+## 0.0.59
+
+### Patch Changes
+
+- 952c567: bump to effect 4.1.3
+- Updated dependencies [952c567]
+    - @efffrida/frida-tools@0.0.68
+    - @efffrida/polyfills@0.0.24
+
+## 0.0.58
+
+### Patch Changes
+
+- 9b4b5ea: bump to effect 4.1.2
+- Updated dependencies [65b1cac]
+- Updated dependencies [9b4b5ea]
+- Updated dependencies [b91c0e6]
+- Updated dependencies [9b4b5ea]
+    - @efffrida/frida-tools@0.0.67
+    - @efffrida/polyfills@0.0.23
+
+## 0.0.57
+
+### Patch Changes
+
+- Updated dependencies [1b8a77e]
+    - @efffrida/frida-tools@0.0.66
+
+## 0.0.56
+
+### Patch Changes
+
+- Updated dependencies [edf94bf]
+    - @efffrida/frida-tools@0.0.65
+
+## 0.0.55
+
+### Patch Changes
+
+- c2be819: bump to frida 17.25.1
+- Updated dependencies [c2be819]
+    - @efffrida/frida-tools@0.0.64
+    - @efffrida/polyfills@0.0.22
+
+## 0.0.54
+
+### Patch Changes
+
+- 5797c25: bump to effect 4.1.1
+- Updated dependencies [5797c25]
+    - @efffrida/frida-tools@0.0.63
+    - @efffrida/polyfills@0.0.21
+
 ## 0.0.53
 
 ### Patch Changes

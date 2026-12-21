@@ -18,27 +18,27 @@
     },
     "dependencies": {
         "@efffrida/platform": "latest",
-        "effect": "4.1.0"
+        "effect": "4.2.1"
     },
     "devDependencies": {
-        "@effect/tsgo": "0.63.0",
-        "@effect/vitest": "4.1.0",
+        "@effect/tsgo": "0.79.0",
+        "@effect/vitest": "4.2.1",
         "@efffrida/polyfills": "latest",
         "@efffrida/vitest-pool": "latest",
-        "@types/frida-gum": "19.12.0",
-        "@types/node": "26.6.6",
-        "@vitest/utils": "5.0.5",
+        "@types/frida-gum": "19.15.0",
+        "@types/node": "26.6.12",
+        "@vitest/utils": "5.1.2",
         "birpc": "4.2.0",
-        "flatted": "3.4.4",
-        "oxfmt": "0.75.0",
-        "oxlint": "1.90.0",
-        "oxlint-tsgolint": "7.0.2005",
-        "typescript": "7.0.2",
-        "vite": "8.3.5",
-        "vitest": "5.0.5"
+        "flatted": "3.6.1",
+        "oxfmt": "0.83.0",
+        "oxlint": "1.98.0",
+        "oxlint-tsgolint": "7.1.2000",
+        "typescript": "7.1.2",
+        "vite": "8.4.4",
+        "vitest": "5.1.2"
     },
     "peerDependencies": {
-        "effect": "4.1.0"
+        "effect": "4.2.1"
     },
-    "packageManager": "pnpm@12.16.1+sha512.091d1dee7927575661b25dab3c2ae31cafc1c54d6b71ed6a6600cf0c1cb10434a447eae14015f1b23e2e6bedeed79df94a932e2164d2832280dce3fb32f656d1"
+    "packageManager": "pnpm@12.30.1+sha512.d097715d3b7b03933428fe0674dbcebd8feba73d08a05d9e0280138846b4aefecf56d8bf809fca0cd7e7362f28e16cb5fdd5fcd9effd5b44269da9895d4ac7a9"
 }

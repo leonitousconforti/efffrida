@@ -1,5 +1,58 @@
 # @efffrida/frida-tools
 
+## 0.0.70
+
+### Patch Changes
+
+- 925f3b6: bump to effect 4.2.1
+- 32691ab: Frida 17.32.0 <https://frida.re/news/2026/12/15/frida-17-32-0-released/>
+- 01d9558: Frida 17.32.1 <https://frida.re/news/2026/12/16/frida-17-32-1-released/>
+
+## 0.0.69
+
+### Patch Changes
+
+- f530fc7: bump to effect 4.1.4
+
+## 0.0.68
+
+### Patch Changes
+
+- 952c567: bump to effect 4.1.3
+
+## 0.0.67
+
+### Patch Changes
+
+- 65b1cac: Bound teardown. Unloading a script, detaching a session, killing a spawned process and removing a remote device now give up after 10 seconds with a warning, so one Frida call that never settles no longer blocks the finalizers after it. The Android emulator device also bounds `emu kill` and force kills the emulator and the `adb shell` running frida-server if they do not exit after SIGTERM. A script unload that rejects is now ignored instead of raising a defect.
+- 9b4b5ea: bump to effect 4.1.2
+- b91c0e6: Frida 17.26.2 <https://frida.re/news/2026/11/07/frida-17-26-2-released/>
+- 9b4b5ea: The Android emulator device restarts frida-server when it exits, up to 5 times over the life of the device. Once a script's session detaches, its `stream`, `sink` and `callExport` fail with a `FridaSessionError` whose `when` is `"detached"`, including calls that were already running, so callers can retry with a new session. Add `FridaDevice.awaitReachable`, which waits until the device answers again.
+
+## 0.0.66
+
+### Patch Changes
+
+- 1b8a77e: Frida 17.26.0 <https://frida.re/news/2026/11/05/frida-17-26-0-released/>
+
+## 0.0.65
+
+### Patch Changes
+
+- edf94bf: Frida 17.25.2 <https://frida.re/news/2026/11/02/frida-17-25-2-released/>
+
+## 0.0.64
+
+### Patch Changes
+
+- c2be819: bump to frida 17.25.1
+
+## 0.0.63
+
+### Patch Changes
+
+- 5797c25: bump to effect 4.1.1
+
 ## 0.0.62
 
 ### Patch Changes

@@ -11,11 +11,11 @@
         "@efffrida/polyfills": "workspace:*",
         "@efffrida/rpc": "workspace:*",
         "@efffrida/sql": "workspace:*",
-        "frida": "17.25.0"
+        "frida": "17.32.1"
     },
     "devDependencies": {
-        "@effect/platform-node": "4.1.0",
-        "effect": "4.1.0",
-        "redis": "6.3.1"
+        "@effect/platform-node": "4.2.1",
+        "effect": "4.2.1",
+        "redis": "6.4.0"
     }
 }

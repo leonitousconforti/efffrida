@@ -1,5 +1,41 @@
 # @efffrida/il2cpp-bridge
 
+## 0.0.63
+
+### Patch Changes
+
+- 925f3b6: bump to effect 4.2.1
+
+## 0.0.62
+
+### Patch Changes
+
+- f530fc7: bump to effect 4.1.4
+
+## 0.0.61
+
+### Patch Changes
+
+- 952c567: bump to effect 4.1.3
+
+## 0.0.60
+
+### Patch Changes
+
+- 9b4b5ea: bump to effect 4.1.2
+
+## 0.0.59
+
+### Patch Changes
+
+- c2be819: bump to frida 17.25.1
+
+## 0.0.58
+
+### Patch Changes
+
+- 5797c25: bump to effect 4.1.1
+
 ## 0.0.57
 
 ### Patch Changes

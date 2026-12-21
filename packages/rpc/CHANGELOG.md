@@ -1,5 +1,89 @@
 # @efffrida/rpc
 
+## 0.0.74
+
+### Patch Changes
+
+- 925f3b6: bump to effect 4.2.1
+- 32691ab: Frida 17.32.0 <https://frida.re/news/2026/12/15/frida-17-32-0-released/>
+- 01d9558: Frida 17.32.1 <https://frida.re/news/2026/12/16/frida-17-32-1-released/>
+- Updated dependencies [925f3b6]
+- Updated dependencies [32691ab]
+- Updated dependencies [01d9558]
+    - @efffrida/frida-tools@0.0.70
+    - @efffrida/polyfills@0.0.26
+
+## 0.0.73
+
+### Patch Changes
+
+- f530fc7: bump to effect 4.1.4
+- Updated dependencies [f530fc7]
+    - @efffrida/frida-tools@0.0.69
+    - @efffrida/polyfills@0.0.25
+
+## 0.0.72
+
+### Patch Changes
+
+- 952c567: bump to effect 4.1.3
+- Updated dependencies [952c567]
+    - @efffrida/frida-tools@0.0.68
+    - @efffrida/polyfills@0.0.24
+
+## 0.0.71
+
+### Patch Changes
+
+- f5b98ae: When the script's message stream fails, the node `FridaRpcClient` now keeps the `FridaSessionError` as the cause of the `RpcClientDefect` instead of only that error's own cause, so callers can see its `when`, e.g. `"detached"` after the session detaches.
+
+## 0.0.70
+
+### Patch Changes
+
+- 9b4b5ea: bump to effect 4.1.2
+- b91c0e6: Frida 17.26.2 <https://frida.re/news/2026/11/07/frida-17-26-2-released/>
+- Updated dependencies [65b1cac]
+- Updated dependencies [9b4b5ea]
+- Updated dependencies [b91c0e6]
+- Updated dependencies [9b4b5ea]
+    - @efffrida/frida-tools@0.0.67
+    - @efffrida/polyfills@0.0.23
+
+## 0.0.69
+
+### Patch Changes
+
+- 1b8a77e: Frida 17.26.0 <https://frida.re/news/2026/11/05/frida-17-26-0-released/>
+- Updated dependencies [1b8a77e]
+    - @efffrida/frida-tools@0.0.66
+
+## 0.0.68
+
+### Patch Changes
+
+- edf94bf: Frida 17.25.2 <https://frida.re/news/2026/11/02/frida-17-25-2-released/>
+- Updated dependencies [edf94bf]
+    - @efffrida/frida-tools@0.0.65
+
+## 0.0.67
+
+### Patch Changes
+
+- c2be819: bump to frida 17.25.1
+- Updated dependencies [c2be819]
+    - @efffrida/frida-tools@0.0.64
+    - @efffrida/polyfills@0.0.22
+
+## 0.0.66
+
+### Patch Changes
+
+- 5797c25: bump to effect 4.1.1
+- Updated dependencies [5797c25]
+    - @efffrida/frida-tools@0.0.63
+    - @efffrida/polyfills@0.0.21
+
 ## 0.0.65
 
 ### Patch Changes
