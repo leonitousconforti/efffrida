@@ -32,7 +32,7 @@
         "@vitest/utils": "5.1.2",
         "birpc": "4.2.0",
         "flatted": "3.6.1",
-        "frida": "17.32.1",
+        "frida": "17.32.3",
         "oxfmt": "0.84.0",
         "oxlint": "1.99.0",
         "oxlint-tsgolint": "7.1.2000",
