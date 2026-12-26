@@ -54,18 +54,18 @@
         "test": "vitest"
     },
     "devDependencies": {
-        "@effect/vitest": "4.2.1",
+        "@effect/vitest": "4.2.2",
         "@efffrida/polyfills": "workspace:*",
         "@efffrida/vitest-pool": "workspace:*",
         "@types/frida-gum": "19.15.0",
         "@types/node": "26.6.12",
         "birpc": "4.2.0",
-        "effect": "4.2.1",
+        "effect": "4.2.2",
         "flatted": "3.6.1",
         "vite": "8.4.4",
         "vitest": "5.1.2"
     },
     "peerDependencies": {
-        "effect": "4.2.1"
+        "effect": "4.2.2"
     }
 }

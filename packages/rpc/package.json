@@ -71,19 +71,19 @@
         "@efffrida/polyfills": "workspace:*"
     },
     "devDependencies": {
-        "@effect/platform-node": "4.2.1",
-        "@effect/vitest": "4.2.1",
+        "@effect/platform-node": "4.2.2",
+        "@effect/vitest": "4.2.2",
         "@efffrida/platform": "workspace:*",
         "@types/frida-gum": "19.15.0",
         "@types/node": "26.6.12",
-        "effect": "4.2.1",
+        "effect": "4.2.2",
         "frida": "17.32.1",
         "redis": "6.4.0",
         "vite": "8.4.4",
         "vitest": "5.1.2"
     },
     "peerDependencies": {
-        "effect": "4.2.1"
+        "effect": "4.2.2"
     },
     "engines": {
         "node": ">=24"
