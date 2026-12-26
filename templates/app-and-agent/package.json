@@ -23,7 +23,7 @@
         "effect": "4.2.1"
     },
     "devDependencies": {
-        "@effect/tsgo": "0.79.0",
+        "@effect/tsgo": "0.80.0",
         "@effect/vitest": "4.2.1",
         "@efffrida/polyfills": "latest",
         "@efffrida/vitest-pool": "latest",
@@ -33,8 +33,8 @@
         "birpc": "4.2.0",
         "flatted": "3.6.1",
         "frida": "17.32.1",
-        "oxfmt": "0.83.0",
-        "oxlint": "1.98.0",
+        "oxfmt": "0.84.0",
+        "oxlint": "1.99.0",
         "oxlint-tsgolint": "7.1.2000",
         "redis": "6.4.0",
         "typescript": "7.1.2",
