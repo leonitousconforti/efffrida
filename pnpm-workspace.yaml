@@ -49,7 +49,7 @@ peerDependencyRules:
 # compile inside agents. Drop these once https://github.com/frida/frida-gum/issues/1195
 # is resolved.
 patchedDependencies:
-  effect@4.2.1: patches/effect@4.2.1.patch
+  effect@4.2.3: patches/effect@4.2.3.patch
   vitest@5.1.2: patches/vitest@5.1.2.patch
 
 minimumReleaseAgeExclude:
