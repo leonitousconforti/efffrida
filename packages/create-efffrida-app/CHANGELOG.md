@@ -1,5 +1,12 @@
 # create-efffrida-app
 
+## 0.0.34
+
+### Patch Changes
+
+- b8ab70c: bump to effect 4.2.3
+- 0138c2e: Frida 17.32.3 <https://frida.re/news/2026/12/23/frida-17-32-3-released/>
+
 ## 0.0.33
 
 ### Patch Changes

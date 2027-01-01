@@ -1,5 +1,15 @@
 # @efffrida/vitest-pool
 
+## 0.0.62
+
+### Patch Changes
+
+- b8ab70c: bump to effect 4.2.3
+- Updated dependencies [b8ab70c]
+- Updated dependencies [0138c2e]
+    - @efffrida/frida-tools@0.0.71
+    - @efffrida/polyfills@0.0.27
+
 ## 0.0.61
 
 ### Patch Changes

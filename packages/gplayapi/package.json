@@ -1,6 +1,6 @@
 {
     "name": "@efffrida/gplayapi",
-    "version": "0.0.44",
+    "version": "0.0.45",
     "description": "Google Play API client for downloading apps",
     "keywords": [
         "effect-ts",
