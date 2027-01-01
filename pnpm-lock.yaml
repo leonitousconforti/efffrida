@@ -186,7 +186,7 @@ overrides:
   madge>typescript: 7.1.2
 
 patchedDependencies:
-  effect@4.2.1: bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132
+  effect@4.2.3: bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132
   vitest@5.1.2: fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252
 
 importers:
@@ -209,8 +209,8 @@ importers:
         specifier: 0.8.9
         version: 0.8.9
       '@effect/docgen':
-        specifier: 4.2.1
-        version: 4.2.1(redis@6.4.0)(typescript@7.1.2)
+        specifier: 4.2.3
+        version: 4.2.3(redis@6.4.0)(typescript@7.1.2)
       '@effect/tsgo':
         specifier: 0.81.1
         version: 0.81.1
@@ -248,14 +248,14 @@ importers:
   packages/create-efffrida-app:
     devDependencies:
       '@effect/platform-node':
-        specifier: 4.2.1
-        version: 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(redis@6.4.0)
+        specifier: 4.2.3
+        version: 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(redis@6.4.0)
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
       effect:
-        specifier: 4.2.1
-        version: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+        specifier: 4.2.3
+        version: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
       redis:
         specifier: 6.4.0
         version: 6.4.0
@@ -273,11 +273,11 @@ importers:
         version: 17.32.3
     devDependencies:
       '@effect/platform-node':
-        specifier: 4.2.1
-        version: 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(redis@6.4.0)
+        specifier: 4.2.3
+        version: 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(redis@6.4.0)
       '@effect/vitest':
-        specifier: 4.2.1
-        version: 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))
+        specifier: 4.2.3
+        version: 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))
       '@types/frida-gum':
         specifier: 19.15.0
         version: 19.15.0
@@ -285,8 +285,8 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       effect:
-        specifier: 4.2.1
-        version: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+        specifier: 4.2.3
+        version: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
       redis:
         specifier: 6.4.0
         version: 6.4.0
@@ -313,8 +313,8 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       effect:
-        specifier: 4.2.1
-        version: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+        specifier: 4.2.3
+        version: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
 
   packages/il2cpp-bridge:
     dependencies:
@@ -326,14 +326,14 @@ importers:
         specifier: 19.15.0
         version: 19.15.0
       effect:
-        specifier: 4.2.1
-        version: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+        specifier: 4.2.3
+        version: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
 
   packages/platform:
     devDependencies:
       '@effect/vitest':
-        specifier: 4.2.1
-        version: 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))
+        specifier: 4.2.3
+        version: 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))
       '@efffrida/polyfills':
         specifier: workspace:*
         version: link:../polyfills
@@ -350,8 +350,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       effect:
-        specifier: 4.2.1
-        version: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+        specifier: 4.2.3
+        version: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
       flatted:
         specifier: 3.6.1
         version: 3.6.1
@@ -388,11 +388,11 @@ importers:
         version: link:../polyfills
     devDependencies:
       '@effect/platform-node':
-        specifier: 4.2.1
-        version: 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(redis@6.4.0)
+        specifier: 4.2.3
+        version: 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(redis@6.4.0)
       '@effect/vitest':
-        specifier: 4.2.1
-        version: 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))
+        specifier: 4.2.3
+        version: 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))
       '@efffrida/platform':
         specifier: workspace:*
         version: link:../platform
@@ -403,8 +403,8 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       effect:
-        specifier: 4.2.1
-        version: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+        specifier: 4.2.3
+        version: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
       frida:
         specifier: 17.32.3
         version: 17.32.3
@@ -421,8 +421,8 @@ importers:
   packages/sql:
     devDependencies:
       '@effect/vitest':
-        specifier: 4.2.1
-        version: 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))
+        specifier: 4.2.3
+        version: 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))
       '@efffrida/polyfills':
         specifier: workspace:*
         version: link:../polyfills
@@ -439,8 +439,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       effect:
-        specifier: 4.2.1
-        version: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+        specifier: 4.2.3
+        version: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
       flatted:
         specifier: 3.6.1
         version: 3.6.1
@@ -458,11 +458,11 @@ importers:
         version: link:../frida-tools
     devDependencies:
       '@effect/platform-node-shared':
-        specifier: 4.2.1
-        version: 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))
+        specifier: 4.2.3
+        version: 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))
       '@effect/vitest':
-        specifier: 4.2.1
-        version: 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))
+        specifier: 4.2.3
+        version: 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))
       '@efffrida/polyfills':
         specifier: workspace:*
         version: link:../polyfills
@@ -479,8 +479,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       effect:
-        specifier: 4.2.1
-        version: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+        specifier: 4.2.3
+        version: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
       flatted:
         specifier: 3.6.1
         version: 3.6.1
@@ -519,11 +519,11 @@ importers:
         version: 17.32.3
     devDependencies:
       '@effect/platform-node':
-        specifier: 4.2.1
-        version: 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(redis@6.4.0)
+        specifier: 4.2.3
+        version: 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(redis@6.4.0)
       effect:
-        specifier: 4.2.1
-        version: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+        specifier: 4.2.3
+        version: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
       redis:
         specifier: 6.4.0
         version: 6.4.0
@@ -534,15 +534,15 @@ importers:
         specifier: latest
         version: link:../../packages/platform
       effect:
-        specifier: 4.2.1
-        version: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+        specifier: 4.2.3
+        version: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
     devDependencies:
       '@effect/tsgo':
         specifier: 0.81.1
         version: 0.81.1
       '@effect/vitest':
-        specifier: 4.2.1
-        version: 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))
+        specifier: 4.2.3
+        version: 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))
       '@efffrida/polyfills':
         specifier: latest
         version: link:../../packages/polyfills
@@ -586,8 +586,8 @@ importers:
   templates/app-and-agent:
     dependencies:
       '@effect/platform-node':
-        specifier: 4.2.1
-        version: 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(redis@6.4.0)
+        specifier: 4.2.3
+        version: 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(redis@6.4.0)
       '@efffrida/frida-tools':
         specifier: latest
         version: link:../../packages/frida-tools
@@ -598,15 +598,15 @@ importers:
         specifier: latest
         version: link:../../packages/rpc
       effect:
-        specifier: 4.2.1
-        version: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+        specifier: 4.2.3
+        version: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
     devDependencies:
       '@effect/tsgo':
         specifier: 0.81.1
         version: 0.81.1
       '@effect/vitest':
-        specifier: 4.2.1
-        version: 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))
+        specifier: 4.2.3
+        version: 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))
       '@efffrida/polyfills':
         specifier: latest
         version: link:../../packages/polyfills
@@ -881,8 +881,8 @@ packages:
     engines: {node: '>=16.17.1'}
     hasBin: true
 
-  '@effect/docgen@4.2.1':
-    resolution: {integrity: sha512-5FugiKEo1o8wLmILgEHp2jodEemE3qSuCPspQvpmVUVxWiU+YgqtSgEReW1goW8CLAvo7SsdftEUgc3hVUsJlQ==}
+  '@effect/docgen@4.2.3':
+    resolution: {integrity: sha512-9U/Wr5pTG2LTVAev2xPk1MBTC/jZ3PMXcgzfom+pNwc/08Yy4O01qgEIN4+hs5woS4u83wyvUsYcMeMLWJkIQQ==}
     engines: {node: '>=22.19.0'}
     hasBin: true
     peerDependencies:
@@ -894,17 +894,17 @@ packages:
     engines: {node: '>=0.10.0'}
     hasBin: true
 
-  '@effect/platform-node-shared@4.2.1':
-    resolution: {integrity: sha512-c2dtjIuXQZ9O5NfizsFnV5ecIDGx/AekcS8dMXT1WVAf+hreBypVyYnpWYjkKqCxaJUqBfFkByJWsm8yruzsMQ==}
+  '@effect/platform-node-shared@4.2.3':
+    resolution: {integrity: sha512-fjg+9pUEB6X5c7LkWFNfah+g538nZa7t5dYcVCI4e/DGUn+MhARSEjx49lTtRDKzYn1RtvPZg0PG0vHxF86c+g==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
-      effect: ^4.2.1
+      effect: ^4.2.3
 
-  '@effect/platform-node@4.2.1':
-    resolution: {integrity: sha512-CnhbuIoM8oxEzgsRznv7cCyaQtN8XBMoDuUtd7z/V759GlJOBZccu6L84Su5LQb+i1ywoZQ+K2laF8ZX9v7rHQ==}
+  '@effect/platform-node@4.2.3':
+    resolution: {integrity: sha512-mxcz+0JjZeK0NMuyRHO8LYeqAhq+F9OnoBxEWgNaDNIYPa3SxJPGFXIZXR9vQBtoVRkQj39zse/S89hPXxFafg==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
-      effect: ^4.2.1
+      effect: ^4.2.3
       redis: '>=5.1.0 <7.0.0'
 
   '@effect/tsgo-darwin-arm64@0.81.1':
@@ -946,10 +946,10 @@ packages:
     resolution: {integrity: sha512-liAZwhn4FL0bZhk1okjYGDxD37Wl1iZwdH+z/7F1PMwqOTW+CkRP1My5/5sDs5OwNLYJa2oSPemOQJSxVIgH4Q==}
     hasBin: true
 
-  '@effect/vitest@4.2.1':
-    resolution: {integrity: sha512-7F/u/v1xbegPssiyTjGUzpFe2U0V/+jJ4I0KgPPjdc4HNHb35fDPJBWd57Ok8GdT2EDF9n8DIa6EHMcFCCFQfg==}
+  '@effect/vitest@4.2.3':
+    resolution: {integrity: sha512-+CUFXhWGzpPxSqjBW+crPtbHO8DhjcjJJQY98I7wySjGnd/utzj02K2NkyD6aEmjitvtPejDdv0FYTXkFLZ5pw==}
     peerDependencies:
-      effect: ^4.2.1
+      effect: ^4.2.3
       vitest: '>=5.0.0 <6.0.0'
 
   '@esbuild/aix-ppc64@0.28.2':
@@ -2207,8 +2207,8 @@ packages:
     resolution: {integrity: sha512-yS+Q5i3hBf7GBkd4KG8a7eBNNWNGLTaEwwYWUijIYM7zrlYDM0BFXHjjPWlWZ1Rg7UaddZeIDmi9jF3HmqiQ2w==}
     engines: {node: '>=6.0.0'}
 
-  effect@4.2.1:
-    resolution: {integrity: sha512-8iAVVp7ERkoZ/UnvdLryTMv84qJZTdcBHDJgKuPWsfZNrIvcE+otuWtFeEXvobvCmJqoJ++V18Va7ZjNbF2+xw==}
+  effect@4.2.3:
+    resolution: {integrity: sha512-2PnV/2Esh4NoB315HaDO9XCQDoSOkIXjfcUXbdLfM+or8GG0qfKZD34Kk15t10nbotUvYfj1dbz2RgvWFs/XiA==}
 
   electron-to-chromium@1.5.509:
     resolution: {integrity: sha512-p8zAumtCz6co5gn5GYkHl5F490LuFCbbq6ZSOicjuLN3p8O9fGHRdUCDzn7z3bO9Y59BIqYwx1BMqrMI1sQhfg==}
@@ -3638,14 +3638,14 @@ snapshots:
       micromatch: 4.0.8
       pkg-entry-points: 1.1.2
 
-  '@effect/docgen@4.2.1(redis@6.4.0)(typescript@7.1.2)':
+  '@effect/docgen@4.2.3(redis@6.4.0)(typescript@7.1.2)':
     dependencies:
       '@babel/code-frame': 8.1.8
       '@effect/markdown-toc': 0.1.0
-      '@effect/platform-node': 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(redis@6.4.0)
+      '@effect/platform-node': 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(redis@6.4.0)
       chalk: 6.0.1
       doctrine: 3.0.0
-      effect: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+      effect: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
       glob: 14.0.9
       prettier: 3.10.3
       ts-morph: 28.0.0
@@ -3671,19 +3671,19 @@ snapshots:
       repeat-string: 1.6.1
       strip-color: 0.1.0
 
-  '@effect/platform-node-shared@4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))':
+  '@effect/platform-node-shared@4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))':
     dependencies:
       '@types/ws': 8.18.2
-      effect: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+      effect: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
       ws: 8.23.3
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node@4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(redis@6.4.0)':
+  '@effect/platform-node@4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(redis@6.4.0)':
     dependencies:
-      '@effect/platform-node-shared': 4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))
-      effect: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+      '@effect/platform-node-shared': 4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))
+      effect: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
       redis: 6.4.0
       undici: 8.14.1
     transitivePeerDependencies:
@@ -3721,9 +3721,9 @@ snapshots:
       '@effect/tsgo-win32-arm64': 0.81.1
       '@effect/tsgo-win32-x64': 0.81.1
 
-  '@effect/vitest@4.2.1(effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))':
+  '@effect/vitest@4.2.3(effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132))(vitest@5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)))':
     dependencies:
-      effect: 4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
+      effect: 4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132)
       vitest: 5.1.2(patch_hash=fb300c86b704c43e583bc289caea33c4c655c7ed77c88f10e9706eb2f0c6d252)(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12))
 
   '@esbuild/aix-ppc64@0.28.2':
@@ -4568,7 +4568,7 @@ snapshots:
     dependencies:
       esutils: 2.0.3
 
-  effect@4.2.1(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132): {}
+  effect@4.2.3(patch_hash=bb3b600aca0483b520c5998874e4dac78a1d9494b875234b13cd57877eb45132): {}
 
   electron-to-chromium@1.5.509: {}
 
