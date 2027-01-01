@@ -1,5 +1,11 @@
 # @efffrida/platform
 
+## 0.0.56
+
+### Patch Changes
+
+- b8ab70c: bump to effect 4.2.3
+
 ## 0.0.55
 
 ### Patch Changes

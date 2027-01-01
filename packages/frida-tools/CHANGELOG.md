@@ -1,5 +1,12 @@
 # @efffrida/frida-tools
 
+## 0.0.71
+
+### Patch Changes
+
+- b8ab70c: bump to effect 4.2.3
+- 0138c2e: Frida 17.32.3 <https://frida.re/news/2026/12/23/frida-17-32-3-released/>
+
 ## 0.0.70
 
 ### Patch Changes
